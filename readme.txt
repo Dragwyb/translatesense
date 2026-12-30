@@ -1,11 +1,12 @@
 === TranslateSense – AI Translation for Polylang ===
-Contributors: dragwyb, aniketji007, alkesh7
-Tags: translation, polylang, multilingual, ai translation, automatic translation
-Requires at least: 5.8
-Tested up to: 7.2
-Requires PHP: 7.4
-Stable tag: 1.2.0
-License: GPLv2 or later
+
+Contributors: dragwyb, aniketji007, alkesh7  
+Tags: translation, polylang, multilingual, ai translation, automatic translation  
+Requires at least: 5.8  
+Tested up to: 7.2  
+Requires PHP: 7.4  
+Stable tag: 1.2.0  
+License: GPLv2 or later  
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 All-in-one AI translation for Polylang. Translate posts, products, taxonomies, media, custom fields, plugin and theme strings, and menus.
@@ -18,7 +19,9 @@ Translate posts, pages, WooCommerce products, custom post types, taxonomy terms,
 
 Choose from multiple AI translation options, including OpenAI, Google Gemini, DeepSeek, Google Translate, Claude (Anthropic), and supported browser-based AI. Claude is integrated through WordPress AI Connectors and requires WordPress 7.0 or later.
 
-Translate content directly in Gutenberg, Elementor, or the Classic Editor. Review and edit translated strings before applying them. Large bulk jobs are processed in the background. Failed translations are automatically retried up to five times, and you can manually retry items that remain unsuccessful.
+Translate content directly in Gutenberg, Elementor, or the Classic Editor. Both Bulk Translation and Editor Translation preserve the existing page layout, design, formatting, and supported editor structures. Editor Translation additionally displays individual translatable strings, allowing you to review and manually edit translations before applying them to your content. This gives you greater control over the final translation without disrupting your existing page structure.
+
+Large bulk jobs are processed in the background. Failed translations are automatically retried up to five times, and you can manually retry items that remain unsuccessful.
 
 Translate WooCommerce product titles, slugs, descriptions, attributes, variations, purchase notes, downloadable file names, featured images, and galleries. Keep supported upsells, cross-sells, and grouped product relationships synchronized between translated products.
 
@@ -45,7 +48,7 @@ TranslateSense brings your main WordPress translation workflows together in one 
 * 🖼️ **WooCommerce Image Translation:** Translate supported product featured images and gallery images as part of product translation workflows.
 * 🗂️ **Media Library Translation:** Select and bulk translate supported media items into target languages.
 * 🏷️ **Automatic Taxonomy Translation:** Translate categories, tags, and supported custom taxonomy terms, including terms linked to translated posts and products.
-* ✏️ **Supported Editors:** Translate content in Gutenberg, Elementor, and the Classic Editor while preserving supported content structures.
+* ✏️ **Gutenberg, Elementor & Classic Editor Translation:** Translate content through Bulk Translation or Editor Translation while preserving the existing page layout, design, formatting, block structure, widget settings, and HTML markup. Editor Translation also displays individual translatable strings, allowing users to review and manually edit each translation for greater control over the final content.
 * 🧩 **ACF and Custom Fields:** Translate supported Advanced Custom Fields, including Repeater, Flexible Content, Group, and supported relationship and media fields.
 * 📈 **SEO Translation:** Translate supported SEO titles, meta descriptions, and metadata from Yoast SEO, Rank Math, and SEOPress.
 * 🔗 **Internal Link Translation:** Update supported internal links and media references to their available translated versions.
@@ -74,17 +77,20 @@ OpenAI, Gemini, and DeepSeek require the API credentials specified by their prov
 * Supports WordPress Core blocks and supported third-party blocks.
 * Includes preconfigured rules for supported blocks and integrations, with fallback extraction for supported unmapped block content.
 * Supports nested blocks and their translatable content, including relevant block attributes.
+* Preserves supported block structures, layout, and configurations during Bulk Translation and Editor Translation.
 
 = Elementor =
 
 * Supports Elementor core widgets and supported widget content.
 * Supports nested widgets, repeater content, and supported Elementor controls.
+* Preserves supported widget structures, layout, and configurations during Bulk Translation and Editor Translation.
 * Includes cross-editor protection to help avoid unintended changes to content from other editors.
 
 = Classic Editor =
 
 * Supports post titles, slugs, excerpts, and content.
 * Extracts supported HTML content and accessibility or interface attributes while preserving markup.
+* Preserves supported HTML structure and formatting during Bulk Translation and Editor Translation.
 
 = Advanced Custom Fields (ACF) =
 
@@ -121,15 +127,20 @@ Media and product relationship synchronization depends on the related content be
 4. Start translation and follow the progress from the progress window. Supported large batches continue processing in the background.
 5. Review failed items and use the retry option if a translation still needs attention.
 
+Bulk Translation automatically translates supported content while preserving the existing page layout, design, formatting, block structures, widget configurations, and supported HTML markup.
+
 TranslateSense automatically retries failed jobs up to five times. You can manually retry failed items after the automatic retry limit is reached. Existing translations and the configured publishing workflow are taken into account.
 
 = Page Editor Translation =
 
 1. Open a post or page in Gutenberg, Elementor, or the Classic Editor.
-2. Click on Auto Translate button in editor.
+2. Click the **Auto Translate** button in the editor.
 3. Choose the target language and provider.
-4. Review, search, and edit the translated content.
-5. Apply the translation, then save the post in your editor.
+4. Review the individual translatable strings displayed by Editor Translation.
+5. Search for specific strings and manually edit their translations whenever needed.
+6. Apply the translations, then save the post in your editor.
+
+Editor Translation gives users direct control over individual translated strings while preserving the existing page layout, design, formatting, block structures, widget configurations, and supported HTML markup.
 
 Applying a translation does not automatically save the post.
 
@@ -189,10 +200,6 @@ Open TranslateSense settings to configure your translation workflow:
 
 Save your settings after making changes. Provider charges, quotas, and rate limits are determined by the selected provider.
 
-== No Paid Upgrade Required ==
-
-The features described in this readme are available without a paid TranslateSense upgrade. TranslateSense does not impose an artificial translation quota. External AI providers may charge for API usage and enforce their own quotas and rate limits. Browser-based translation depends on browser and device support.
-
 == Screenshots ==
 
 1. Automatic AI Translation for WordPress Pages
@@ -221,6 +228,16 @@ TranslateSense uses the following external services for translation and feedback
 - **Browser AI:** Uses the browser's built-in AI for translation without sending content to external services.
 
 - **Dragwyb Feedback Service:** Feedback submitted through the plugin is sent to [Dragwyb](https://feedback.dragwyb.com). [Privacy Policy](https://dragwyb.com/privacy-policy/?utm_source=wpplugin&utm_medium=readme&utm_campaign=translatesense) | [Terms](https://dragwyb.com/terms/?utm_source=wpplugin&utm_medium=readme&utm_campaign=translatesense)
+
+== Special Thanks ==
+
+Special thanks to the team behind [Polylang](https://wordpress.org/plugins/polylang/) for creating and maintaining a great multilingual foundation for WordPress.
+
+== Source Code and Contributions ==
+
+TranslateSense is open source under the GPLv2 or later license. Explore the source code, report issues, or contribute on GitHub:
+
+[GitHub Repository](https://github.com/Dragwyb/translatesense)
 
 == Installation ==
 
@@ -265,7 +282,7 @@ TranslateSense supports posts, pages, supported custom post types, WooCommerce p
 
 = Can I bulk translate large blogs and WooCommerce stores? =
 
-Yes. Select multiple supported posts, pages, custom post types, products, or taxonomy terms and choose one or more target languages. Supported bulk jobs run in the background, so you can monitor progress while larger batches are processed.
+Yes. Select multiple supported posts, pages, custom post types, products, or taxonomy terms and choose one or more target languages. Supported bulk jobs run in the background, so you can monitor progress while larger batches are processed. Bulk Translation preserves the existing page layout, design, formatting, and supported editor structures.
 
 = What happens when a translation job fails? =
 
@@ -293,7 +310,19 @@ Open TranslateSense settings and find the plugin and theme string translation op
 
 = Which editors are supported? =
 
-TranslateSense supports Gutenberg, Elementor, and the Classic Editor. It also supports configured ACF fields and supported SEO integrations.
+TranslateSense supports Gutenberg, Elementor, and the Classic Editor. Both Bulk Translation and Editor Translation preserve supported page layouts, formatting, and editor structures. Editor Translation additionally displays individual translatable strings so users can review and manually edit translations before applying them. It also supports configured ACF fields and supported SEO integrations.
+
+= Does TranslateSense preserve my existing page layout during translation? =
+
+Yes. Both Bulk Translation and Editor Translation are designed to preserve the existing page layout, design, formatting, and supported editor structures.
+
+Gutenberg translation preserves supported block structures, nested blocks, and relevant block attributes. Elementor translation preserves supported widget structures, nested widgets, repeater content, and widget configurations. Classic Editor translation preserves supported HTML markup, formatting, and content structure.
+
+= What is the difference between Bulk Translation and Editor Translation? =
+
+Bulk Translation automatically translates selected content, including multiple posts, pages, products, and other supported items, while preserving their existing layout and editor structures.
+
+Editor Translation works inside the editor and displays individual translatable strings. You can review, search, and manually edit those strings before applying the translations. This gives you more control over the final translated content while preserving the existing layout and structure.
 
 = Does TranslateSense support Advanced Custom Fields (ACF)? =
 
@@ -305,7 +334,7 @@ TranslateSense supports translation of configured SEO metadata from Yoast SEO, R
 
 = Can I review translations before publishing? =
 
-Yes. Page Editor Translation lets you review and edit translated strings before applying them to your content. Applying translations does not automatically save the post; save it in the editor. Bulk Translation follows the publishing workflow configured in the plugin settings.
+Yes. Page Editor Translation lets you review and manually edit individual translated strings before applying them to your content. Applying translations does not automatically save the post; save it in the editor. Bulk Translation follows the publishing workflow configured in the plugin settings.
 
 = Does browser-based AI work when I close the tab? =
 
@@ -315,18 +344,10 @@ No. Browser-based translation requires the relevant browser tab to remain open w
 
 TranslateSense saves translated strings and package mappings in your WordPress database. When the same source text is encountered again, it can reuse a saved translation instead of sending another request to the AI provider.
 
-== Special Thanks ==
-
-Special thanks to the team behind [Polylang](https://wordpress.org/plugins/polylang/) for creating and maintaining a great multilingual foundation for WordPress.
-
-== Source Code and Contributions ==
-
-TranslateSense is open source under the GPLv2 or later license. Explore the source code, report issues, or contribute on GitHub:
-[GitHub Repository](https://github.com/Dragwyb/translatesense)
-
 == Changelog ==
 
 = Version : 1.2.0 =
+
 * **New:** Added Google Translate support to page, bulk, and string translation workflows.
 * **New:** Added DeepSeek as an AI translation provider.
 * **New:** Added Claude (Anthropic) support through WordPress AI Connectors on WordPress 7.0+.
@@ -348,6 +369,7 @@ TranslateSense is open source under the GPLv2 or later license. Explore the sour
 * **Improved:** Compatibility with newer WordPress and PHP versions.
 
 = Version :  1.0.1 =
+
 * **New:** Added a Translation Context Awareness setting and removed the Prompt Customization setting.
 * **New:** Added confirmation alerts when clicking outside a modal or its overlay, helping prevent accidental modal closures.
 * **Fixed:** An issue with translated post slugs containing encoded characters.
@@ -376,4 +398,5 @@ TranslateSense is open source under the GPLv2 or later license. Explore the sour
 * **Other:** Tested compatibility with WordPress 7.2.
 
 = Complete Release History =
+
 View changelogs for previous TranslateSense versions on our [Documentation Site](https://docs.dragwyb.com/translatesense-release-history/?utm_source=wpplugin&utm_medium=readme&utm_campaign=translatesense).
