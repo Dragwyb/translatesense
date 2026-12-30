@@ -211,6 +211,17 @@ Save your settings after making changes. Provider charges, quotas, and rate limi
 7. Discover Static Strings in Plugins and Themes
 8. Translate Plugin and Theme Strings with Polylang
 
+== Recommended Plugins ==
+
+If you find TranslateSense helpful, you might also like our other free WordPress plugins from Dragwyb:
+
+* 🧩 **[Smart Form Builder](https://wordpress.org/plugins/smart-form-builder-by-dragwyb/)** – Build professional WordPress forms with an intuitive drag-and-drop form builder.
+* 💬 **[Dragwyb Click to Chat](https://wordpress.org/plugins/dragwyb-click-to-chat/)** – Connect with your website visitors through WhatsApp, Telegram, and other popular messaging platforms.
+* 🤖 **[AI Agent Workflows](https://wordpress.org/plugins/dragwyb-ai-agent-workflows/)** – Build visual automation workflows in WordPress using webhooks, form triggers, WooCommerce events, and AI agent actions.
+* 🔄 **[Flipbox Addon for Elementor](https://wordpress.org/plugins/ultimate-flipbox-addon-for-elementor/)** – Create interactive, animated 3D flip boxes with customizable layouts, effects, and widgets in Elementor.
+
+All these plugins are available for free on WordPress.org. Explore more tools from [Dragwyb](https://dragwyb.com/).
+
 == External Services ==
 
 TranslateSense uses the following external services for translation and feedback:
@@ -355,6 +366,7 @@ TranslateSense saves translated strings and package mappings in your WordPress d
 * **New:** Added Polylang String Translation to discover, review, register, and translate supported plugin and theme strings.
 * **New:** Added separate settings for translating registered strings on the website frontend and in the WordPress admin area.
 * **New:** Detect updated content and show the Re-Translate button in Free. Re-Translation works in Pro.
+* **Fixed:** Elementor atomic widgets translation issue.
 * **Fixed:** Google Translate handling when the source and target languages are the same.
 * **Fixed:** Issues with detecting and updating strings that were already translated.
 * **Fixed:** Duplicate items in bulk translation and handling of posts or taxonomy terms deleted during processing.
